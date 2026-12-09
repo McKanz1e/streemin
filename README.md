@@ -8,6 +8,14 @@ Ever picked a movie on your Mac, then had to find the same file again using the 
 
 I built Streemin' for my own setup and use it myself. I wanted one app where I could mirror my screen, play a movie in a few clicks, and open a shared folder from the couch. I’ve used it with my Hisense TV running VIDAA, and I’m sharing it for anyone who wants the same setup on a compatible TV.
 
+## Support Streemin'
+
+Enjoying the app? Thanks for giving it a spin. ❤️ The donation link is coming soon.
+
+[![Donate](https://img.shields.io/badge/Donate-Coming%20soon-9f1853?style=for-the-badge)](#support-streemin)
+
+<!-- Replace the badge target with the donation URL when it is ready. -->
+
 ![Streemin' showing the file queue, TV playback controls, screen mirroring, folder sharing, and the settings menu](streeming-demo.gif)
 
 *Streemin' 1.9.5 interface demo with sample media, simulated playback, and an illustration of the settings menu. [Dark appearance](streeming-panel.png) · [Light appearance](streeming-panel-light.png).*
@@ -76,14 +84,6 @@ Streemin' can create a separate macOS display and send its picture to a TV brows
 Developer website coming soon. This is where I’ll share my other Mac apps and projects.
 
 <!-- Turn the text above into a link when the developer website is ready. -->
-
-## Support Streemin'
-
-Enjoying the app? Thanks for giving it a spin. ❤️ The donation link is coming soon.
-
-[![Donate](https://img.shields.io/badge/Donate-Coming%20soon-9f1853?style=for-the-badge)](#support-streemin)
-
-<!-- Replace the badge target with the donation URL when it is ready. -->
 
 ## License and redistribution
 
