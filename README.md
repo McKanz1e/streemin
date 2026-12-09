@@ -10,11 +10,9 @@ I built Streemin' for my own setup and use it myself. I wanted one app where I c
 
 ## Support Streemin'
 
-Enjoying the app? Thanks for giving it a spin. ❤️ The donation link is coming soon.
+Enjoying the app? You can support Streemin’ with a voluntary contribution via monobank. Thanks for giving it a spin. ❤️
 
-[![Donate](https://img.shields.io/badge/Donate-Coming%20soon-9f1853?style=for-the-badge)](#support-streemin)
-
-<!-- Replace the badge target with the donation URL when it is ready. -->
+[![Donate via monobank](https://img.shields.io/badge/Donate-monobank-9f1853?style=for-the-badge)](https://send.monobank.ua/jar/HPFdL9Mzw)
 
 ![Streemin' showing the file queue, TV playback controls, screen mirroring, folder sharing, and the settings menu](streeming-demo.gif)
 
