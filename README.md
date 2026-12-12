@@ -21,7 +21,7 @@ Enjoying the app? You can support Streemin’ with a voluntary contribution via 
 ## What you can do
 
 1. **Mirror your Mac or a single window at up to 4K with compatible TVs.** Put your whole display on the TV, or share one window's video on macOS 12.3 or later.
-2. **Play files right from your Mac.** Pick one or more videos, songs, or photos, then hit Play to send them straight to the TV.
+2. **Play files right from your Mac.** Hold one or more files from Finder over the Streemin’ icon in the macOS menu bar. When the panel opens, drop them into the highlighted **Files** section. Double-click a queued video, audio file, or photo to play it on the selected TV. A single click selects it. Use **Previous** and **Next** to browse photos. Streemin’ converts HEIC and HEIF to JPEG for direct playback.
 3. **Browse your media folder on the TV.** Share a folder from your Mac and open it from the TV’s media sources.
 4. **Run the playlist from your Mac.** Pick any file in the queue, play or pause, stop, or skip back and forth. The player shows elapsed and remaining time when available, with scrubbing on TVs that support seeking.
 5. **Choose where mirroring audio plays.** Tick Mac, TV, or both. Changing TV audio during mirroring restarts the stream. On macOS 12, audio on both devices requires a multi-output device with BlackHole.
@@ -45,11 +45,15 @@ The interface is available in Arabic, Cantonese, Chinese (Simplified and Traditi
 - A compatible **DLNA/UPnP TV or receiver**. For playback started from the Mac, it must accept remote playback commands. For browsing a shared folder, it needs a DLNA media browser.
 - A Mac and TV on the **same local network**. They can use the same Wi‑Fi or connect to the same home router by Ethernet. Guest Wi‑Fi or device isolation can prevent discovery.
 - **Local Network** access when macOS asks. **Screen Recording** permission is required for screen or window mirroring.
-- FFmpeg is included in the packaged download.
+- Install [FFmpeg](https://ffmpeg.org/download.html) for screen mirroring and media that needs transcoding. With Homebrew, run `brew install ffmpeg`.
+
+## Build from source
+
+Download `streemin-source-1.11.6.zip` from the [1.11.6 release](https://github.com/McKanz1e/streemin/releases/tag/v1.11.6). Extract it on a Mac with the Xcode command-line tools and Python 3, then run `bash build.sh` in the extracted directory. The archive includes `BUILD.md` with the details.
 
 ## Get started
 
-1. Open the **Releases** tab, download the app ZIP when available, and move the extracted app to **Applications**.
+1. Open your local build from `dist/`. Streemin’ appears in the macOS menu bar.
 2. Connect your Mac and TV to the same local network.
 3. Open Streemin' from the menu bar and select your TV. To share your screen, grant screen recording permission when macOS asks.
 
@@ -65,7 +69,7 @@ The **Streaming Quality** picker in **Main Display** controls live screen and wi
 
 **Direct file playback and the DLNA media server** send the original file with the default picture settings and playback controls. File boost alone re-encodes audio and preserves the video stream. Streemin' applies no frame-rate cap in either mode. A 60 fps file reaches the TV at its original frame rate. Whether the TV plays it smoothly depends on the TV’s support for the codec, resolution, and frame rate, plus the available network speed. Playback at 4K, 8K, and 60 fps has not been verified.
 
-Open **Settings → TV Picture Settings** to adjust brightness, contrast, saturation, gamma and hue for the selected TV. Turn on **Remember picture settings for this TV** to keep them across app launches. The Mac processes the picture before sending it to the TV. Applying changes reconnects live DLNA streams and updates the browser display immediately. Reopen a library video to apply changes there. Adjusted files need time to prepare. The **Video adjustments** button in **Files** also offers speed, aspect ratio, crop and rotation for direct playback. Use **Use Default**, then **Apply**, to reset the controls together.
+Open **Settings → TV Picture Settings** to adjust brightness, contrast, saturation, gamma and hue for the selected TV. Turn on **Remember picture settings for this TV** to keep them across app launches. The Mac processes the picture before sending it to the TV. Applying changes reconnects live DLNA streams. Reopen a library video to apply changes there. Adjusted files need time to prepare. The **Video adjustments** button in **Files** also offers speed, aspect ratio, crop and rotation for direct playback. Use **Use Default**, then **Apply**, to reset the controls together.
 
 Live screen mirroring has a delay. On one Hisense TV running VIDAA, the picture was roughly 7–8 seconds behind with Streemin' 1.6.2. The delay can vary with the TV, streaming format, and network conditions. Mirroring works best for showing slides or other content that can tolerate a delay. For tasks that need instant feedback, such as typing, moving windows, or gaming, use a directly connected second monitor.
 
@@ -73,13 +77,9 @@ Use **Settings → Streaming Buffer** to set the startup buffer for the H.264/AA
 
 Tried it on your TV? I’d love to hear how it went. 💬 Open **Issues → New issue** to share a compatibility report, report a bug, or suggest a feature. Include your TV model, macOS version, Streemin' version, and what you tried. If something broke, a few steps to reproduce it help.
 
-## Experimental second display
-
-Streemin' can create a separate macOS display and send its picture to a TV browser on the same network. Select the TV and choose **Settings → Extend Desktop in TV Browser (Preview)**, then open the address shown by the app in the TV’s browser. The address uses the Mac's local IP and port 8765, so you can bookmark it on the TV and reuse it while the Mac keeps the same IP. To see the address again, choose **Settings → Show TV Browser Address**. This experiment sends video only. It has displayed a test frame in desktop Chrome. Compatibility and latency on Hisense VIDAA are still to be verified.
-
 ## Developer website
 
-Developer website coming soon. This is where I’ll share my other Mac apps and projects.
+See the [Streemin’ page on Apparoo Labs](https://apparoolabs.pages.dev/streemin/) for the demo and app details.
 
 <!-- Turn the text above into a link when the developer website is ready. -->
 
